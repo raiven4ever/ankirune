@@ -2,6 +2,15 @@
 
 Ankirune is a Python DSL in development for authoring direct-recall, multiple-choice, and stateful procedural flashcards and exporting them as Anki decks.
 
+## Install from GitHub
+
+With Python 3.10 or newer and Git installed, run these commands in your Python environment to install Ankirune and verify the import.
+
+```sh
+python -m pip install "git+https://github.com/raiven4ever/ankirune.git"
+python -c "import ankirune; print(ankirune.__file__)"
+```
+
 ## Examples
 
 These scripts demonstrate the planned authoring API. Running them requires the card constructors and deck exporter, which are still in development.
@@ -12,9 +21,11 @@ These scripts demonstrate the planned authoring API. Running them requires the c
 
 ## Development setup
 
-From the repository root on Windows, create a virtual environment and install the package in editable mode.
+To work on the library or its examples, clone the repository and install it in editable mode. In Windows PowerShell, run the following commands.
 
 ```powershell
+git clone https://github.com/raiven4ever/ankirune.git
+cd ankirune
 python -m venv .venv
 .\.venv\Scripts\python -m pip install -e .
 ```
