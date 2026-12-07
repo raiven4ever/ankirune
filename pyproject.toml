@@ -8,6 +8,13 @@ version = "0.1.0"
 description = "A Python DSL for authoring Anki decks"
 readme = "README.md"
 requires-python = ">=3.10"
+dependencies = ["genanki>=0.13.1,<0.14"]
+
+[project.optional-dependencies]
+mermaid = ["mermaidx>=0.11.4,<0.12"]
+
+[tool.setuptools.package-data]
+ankirune = ["templates/*.js", "templates/*.css"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
