@@ -1,0 +1,22 @@
+# Local agent instructions
+/AGENTS.md
+
+# Local project documentation
+/docs/
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python environments, caches, and build artifacts
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Generated Anki decks
+*.apkg
